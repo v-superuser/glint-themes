@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "themes": [
+    {
+      "id": "8bit",
+      "name": "8-bit",
+      "author": "Glint",
+      "license": "MIT",
+      "accent": "#5CFF8A",
+      "background": "#0B1040",
+      "url": "themes/8bit/theme.json",
+      "preview": null
+    },
+    {
+      "id": "amber",
+      "name": "Amber",
+      "author": "Glint",
+      "license": "MIT",
+      "accent": "#FFC35C",
+      "background": "#140D07",
+      "url": "themes/amber/theme.json",
+      "preview": null
+    },
+    {
+      "id": "catppuccin-mocha",
+      "name": "Catppuccin Mocha",
+      "author": "Glint \u00b7 palette by the Catppuccin org (Catppuccin Mocha)",
+      "license": "MIT",
+      "accent": "#CBA6F7",
+      "background": "#1E1E2E",
+      "url": "themes/catppuccin-mocha/theme.json",
+      "preview": null
+    },
+    {
+      "id": "dracula",
+      "name": "Dracula",
+      "author": "Glint \u00b7 palette by the Dracula Theme team (Dracula)",
+      "license": "MIT",
+      "accent": "#BD93F9",
+      "background": "#282A36",
+      "url": "themes/dracula/theme.json",
+      "preview": null
+    },
+    {
+      "id": "nord",
+      "name": "Nord",
+      "author": "Glint \u00b7 palette by Arctic Ice Studio (Nord)",
+      "license": "MIT",
+      "accent": "#88C0D0",
+      "background": "#2E3440",
+      "url": "themes/nord/theme.json",
+      "preview": null
+    },
+    {
+      "id": "oled",
+      "name": "OLED black",
+      "author": "Glint",
+      "license": "MIT",
+      "accent": "#FFFFFF",
+      "background": "#000000",
+      "url": "themes/oled/theme.json",
+      "preview": null
+    }
+  ]
+}

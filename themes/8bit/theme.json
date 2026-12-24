@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "8bit",
+  "name": "8-bit",
+  "author": "Glint",
+  "license": "MIT",
+  "colors": {
+    "background": "#0B1040",
+    "panel": "#141C6B",
+    "accent": "#5CFF8A",
+    "text": "#FFFFFF",
+    "muted": "#C8D0FFCC",
+    "glass": "#0B104099",
+    "glassSolid": "#0B1040E6",
+    "glassEdge": "#5CFF8A55",
+    "warn": "#FFE45C",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "pixel",
+    "body": "pixel",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 0,
+    "tabs": "square"
+  },
+  "focus": {
+    "style": "ring",
+    "scale": 1.0
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#0B1040",
+      "#1A237E"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": true
+  },
+  "sounds": "chiptune",
+  "pet": {
+    "kind": "cat",
+    "coat": "orange"
+  }
+}

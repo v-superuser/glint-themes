@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "catppuccin-mocha",
+  "name": "Catppuccin Mocha",
+  "author": "Glint \u00b7 palette by the Catppuccin org (Catppuccin Mocha)",
+  "license": "MIT",
+  "colors": {
+    "background": "#1E1E2E",
+    "panel": "#313244",
+    "accent": "#CBA6F7",
+    "text": "#CDD6F4",
+    "muted": "#BAC2DECC",
+    "glass": "#31324466",
+    "glassSolid": "#1E1E2EE6",
+    "glassEdge": "#CDD6F426",
+    "warn": "#F9E2AF",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 12,
+    "tabs": "pill"
+  },
+  "focus": {
+    "style": "glow",
+    "scale": 1.07
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#1E1E2E",
+      "#313244"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": false
+  },
+  "sounds": "classic",
+  "pet": {
+    "kind": "cat",
+    "coat": "orange"
+  }
+}

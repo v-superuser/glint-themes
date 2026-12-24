@@ -1,0 +1,52 @@
+{
+  "glint-theme": 1,
+  "id": "oled",
+  "name": "OLED black",
+  "author": "Glint",
+  "license": "MIT",
+  "colors": {
+    "background": "#000000",
+    "panel": "#0A0A0A",
+    "accent": "#FFFFFF",
+    "text": "#FFFFFF",
+    "muted": "#FFFFFFB3",
+    "glass": "#00000008",
+    "glassSolid": "#000000F2",
+    "glassEdge": "#FFFFFF14",
+    "warn": "#FFC35C",
+    "scrim": 1.4
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 12,
+    "tabs": "pill"
+  },
+  "focus": {
+    "style": "ring",
+    "scale": 1.05
+  },
+  "wallpaper": {
+    "kind": "none"
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": false
+  },
+  "sounds": "classic",
+  "pet": {
+    "kind": "cat",
+    "coat": "orange"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "nord",
+  "name": "Nord",
+  "author": "Glint \u00b7 palette by Arctic Ice Studio (Nord)",
+  "license": "MIT",
+  "colors": {
+    "background": "#2E3440",
+    "panel": "#3B4252",
+    "accent": "#88C0D0",
+    "text": "#ECEFF4",
+    "muted": "#D8DEE9CC",
+    "glass": "#3B425266",
+    "glassSolid": "#2E3440E6",
+    "glassEdge": "#ECEFF426",
+    "warn": "#EBCB8B",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 12,
+    "tabs": "pill"
+  },
+  "focus": {
+    "style": "glow",
+    "scale": 1.07
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#2E3440",
+      "#434C5E"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": false
+  },
+  "sounds": "classic",
+  "pet": {
+    "kind": "cat",
+    "coat": "orange"
+  }
+}

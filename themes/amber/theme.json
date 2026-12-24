@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "amber",
+  "name": "Amber",
+  "author": "Glint",
+  "license": "MIT",
+  "colors": {
+    "background": "#140D07",
+    "panel": "#231810",
+    "accent": "#FFC35C",
+    "text": "#FFE9C7",
+    "muted": "#FFE9C7B3",
+    "glass": "#2A1A0C66",
+    "glassSolid": "#1C1209E6",
+    "glassEdge": "#FFC35C26",
+    "warn": "#FF9A3C",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 12,
+    "tabs": "pill"
+  },
+  "focus": {
+    "style": "glow",
+    "scale": 1.07
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#140D07",
+      "#2A1A0C"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": false
+  },
+  "sounds": "soft",
+  "pet": {
+    "kind": "cat",
+    "coat": "orange"
+  }
+}

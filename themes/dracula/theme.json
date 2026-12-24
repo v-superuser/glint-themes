@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "dracula",
+  "name": "Dracula",
+  "author": "Glint \u00b7 palette by the Dracula Theme team (Dracula)",
+  "license": "MIT",
+  "colors": {
+    "background": "#282A36",
+    "panel": "#44475A",
+    "accent": "#BD93F9",
+    "text": "#F8F8F2",
+    "muted": "#F8F8F2B3",
+    "glass": "#44475A66",
+    "glassSolid": "#282A36E6",
+    "glassEdge": "#F8F8F226",
+    "warn": "#F1FA8C",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 12,
+    "tabs": "pill"
+  },
+  "focus": {
+    "style": "glow",
+    "scale": 1.07
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#282A36",
+      "#44475A"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": false
+  },
+  "sounds": "classic",
+  "pet": {
+    "kind": "cat",
+    "coat": "orange"
+  }
+}
