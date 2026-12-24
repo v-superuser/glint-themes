@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "synthwave",
+  "name": "Synthwave",
+  "author": "Glint",
+  "license": "MIT",
+  "colors": {
+    "background": "#150A2E",
+    "panel": "#2A1458",
+    "accent": "#FF5FD2",
+    "text": "#FFFFFF",
+    "muted": "#D9CCFFCC",
+    "glass": "#2A145866",
+    "glassSolid": "#150A2EE6",
+    "glassEdge": "#FF5FD226",
+    "warn": "#FFD25F",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 4,
+    "tabs": "square"
+  },
+  "focus": {
+    "style": "glow",
+    "scale": 1.08
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#150A2E",
+      "#4A1568"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": true
+  },
+  "sounds": "chiptune",
+  "pet": {
+    "kind": "cat",
+    "coat": "white"
+  }
+}

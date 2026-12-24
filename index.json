@@ -32,6 +32,16 @@
       "preview": null
     },
     {
+      "id": "deep-sea",
+      "name": "Deep Sea",
+      "author": "Glint",
+      "license": "MIT",
+      "accent": "#5CF2D6",
+      "background": "#04151F",
+      "url": "themes/deep-sea/theme.json",
+      "preview": null
+    },
+    {
       "id": "dracula",
       "name": "Dracula",
       "author": "Glint \u00b7 palette by the Dracula Theme team (Dracula)",
@@ -39,6 +49,26 @@
       "accent": "#BD93F9",
       "background": "#282A36",
       "url": "themes/dracula/theme.json",
+      "preview": null
+    },
+    {
+      "id": "everforest",
+      "name": "Everforest",
+      "author": "Glint \u00b7 palette by sainnhe (Everforest)",
+      "license": "MIT",
+      "accent": "#A7C080",
+      "background": "#232A2E",
+      "url": "themes/everforest/theme.json",
+      "preview": null
+    },
+    {
+      "id": "gruvbox",
+      "name": "Gruvbox",
+      "author": "Glint \u00b7 palette by Pavel Pertsev (Gruvbox)",
+      "license": "MIT",
+      "accent": "#FABD2F",
+      "background": "#282828",
+      "url": "themes/gruvbox/theme.json",
       "preview": null
     },
     {
@@ -59,6 +89,36 @@
       "accent": "#FFFFFF",
       "background": "#000000",
       "url": "themes/oled/theme.json",
+      "preview": null
+    },
+    {
+      "id": "rose-pine",
+      "name": "Ros\u00e9 Pine",
+      "author": "Glint \u00b7 palette by the Ros\u00e9 Pine team",
+      "license": "MIT",
+      "accent": "#EBBCBA",
+      "background": "#191724",
+      "url": "themes/rose-pine/theme.json",
+      "preview": null
+    },
+    {
+      "id": "synthwave",
+      "name": "Synthwave",
+      "author": "Glint",
+      "license": "MIT",
+      "accent": "#FF5FD2",
+      "background": "#150A2E",
+      "url": "themes/synthwave/theme.json",
+      "preview": null
+    },
+    {
+      "id": "tokyo-night",
+      "name": "Tokyo Night",
+      "author": "Glint \u00b7 palette by enkia (Tokyo Night)",
+      "license": "MIT",
+      "accent": "#7AA2F7",
+      "background": "#1A1B26",
+      "url": "themes/tokyo-night/theme.json",
       "preview": null
     }
   ]

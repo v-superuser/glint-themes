@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "everforest",
+  "name": "Everforest",
+  "author": "Glint \u00b7 palette by sainnhe (Everforest)",
+  "license": "MIT",
+  "colors": {
+    "background": "#232A2E",
+    "panel": "#343F44",
+    "accent": "#A7C080",
+    "text": "#E9DFC4",
+    "muted": "#D3C6AACC",
+    "glass": "#343F4466",
+    "glassSolid": "#232A2EE6",
+    "glassEdge": "#D3C6AA26",
+    "warn": "#E69875",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 12,
+    "tabs": "pill"
+  },
+  "focus": {
+    "style": "lift",
+    "scale": 1.06
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#232A2E",
+      "#3D484D"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": false
+  },
+  "sounds": "soft",
+  "pet": {
+    "kind": "dog",
+    "coat": "orange"
+  }
+}

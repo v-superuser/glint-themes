@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "tokyo-night",
+  "name": "Tokyo Night",
+  "author": "Glint \u00b7 palette by enkia (Tokyo Night)",
+  "license": "MIT",
+  "colors": {
+    "background": "#1A1B26",
+    "panel": "#24283B",
+    "accent": "#7AA2F7",
+    "text": "#D5DCF9",
+    "muted": "#C0CAF5CC",
+    "glass": "#24283B66",
+    "glassSolid": "#1A1B26E6",
+    "glassEdge": "#C0CAF526",
+    "warn": "#E0AF68",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 12,
+    "tabs": "pill"
+  },
+  "focus": {
+    "style": "glow",
+    "scale": 1.07
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#16161E",
+      "#292E42"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": false
+  },
+  "sounds": "classic",
+  "pet": {
+    "kind": "cat",
+    "coat": "grey"
+  }
+}

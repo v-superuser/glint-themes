@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "rose-pine",
+  "name": "Ros\u00e9 Pine",
+  "author": "Glint \u00b7 palette by the Ros\u00e9 Pine team",
+  "license": "MIT",
+  "colors": {
+    "background": "#191724",
+    "panel": "#26233A",
+    "accent": "#EBBCBA",
+    "text": "#E0DEF4",
+    "muted": "#E0DEF4CC",
+    "glass": "#26233A66",
+    "glassSolid": "#191724E6",
+    "glassEdge": "#E0DEF426",
+    "warn": "#F6C177",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 18,
+    "tabs": "pill"
+  },
+  "focus": {
+    "style": "glow",
+    "scale": 1.07
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#191724",
+      "#403D52"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": false
+  },
+  "sounds": "soft",
+  "pet": {
+    "kind": "cat",
+    "coat": "white"
+  }
+}

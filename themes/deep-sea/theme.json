@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "deep-sea",
+  "name": "Deep Sea",
+  "author": "Glint",
+  "license": "MIT",
+  "colors": {
+    "background": "#04151F",
+    "panel": "#0B2C3D",
+    "accent": "#5CF2D6",
+    "text": "#EAFBFF",
+    "muted": "#BFE6EECC",
+    "glass": "#0B2C3D66",
+    "glassSolid": "#04151FE6",
+    "glassEdge": "#5CF2D626",
+    "warn": "#FFB86B",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 20,
+    "tabs": "pill"
+  },
+  "focus": {
+    "style": "glow",
+    "scale": 1.07
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#04151F",
+      "#0A4052"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": false
+  },
+  "sounds": "classic",
+  "pet": {
+    "kind": "cat",
+    "coat": "white"
+  }
+}

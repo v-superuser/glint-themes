@@ -1,0 +1,56 @@
+{
+  "glint-theme": 1,
+  "id": "gruvbox",
+  "name": "Gruvbox",
+  "author": "Glint \u00b7 palette by Pavel Pertsev (Gruvbox)",
+  "license": "MIT",
+  "colors": {
+    "background": "#282828",
+    "panel": "#3C3836",
+    "accent": "#FABD2F",
+    "text": "#FBF1C7",
+    "muted": "#EBDBB2CC",
+    "glass": "#3C383666",
+    "glassSolid": "#282828E6",
+    "glassEdge": "#EBDBB226",
+    "warn": "#FE8019",
+    "scrim": 1.0
+  },
+  "type": {
+    "display": "unbounded",
+    "body": "figtree",
+    "scale": 1.0
+  },
+  "shape": {
+    "tileRadius": 6,
+    "tabs": "pill"
+  },
+  "focus": {
+    "style": "ring",
+    "scale": 1.04
+  },
+  "wallpaper": {
+    "kind": "gradient",
+    "colors": [
+      "#1D2021",
+      "#3C3836"
+    ]
+  },
+  "layout": {
+    "rows": [
+      "continue",
+      "apps",
+      "appRow",
+      "discover"
+    ],
+    "hero": true,
+    "clock": true,
+    "tileSize": "M",
+    "scanlines": false
+  },
+  "sounds": "soft",
+  "pet": {
+    "kind": "cat",
+    "coat": "calico"
+  }
+}
